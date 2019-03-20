@@ -1,2 +1,2 @@
-Welcome to the wiki of the Poem Translation wiki of socialtranslation of Github!
+Welcome to the wiki of Poem Translation of socialtranslation of Github!
 To be filled...
